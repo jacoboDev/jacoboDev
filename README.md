@@ -30,4 +30,4 @@ Python · FastAPI · Java · TypeScript · Next.js · Supabase · Docker · Git/
 ## Contacto
 
 - Email: jacobo.develop@gmail.com
-- LinkedIn: https://linkedin.com/in/jacobo-pereira-
+- LinkedIn: https://linkedin.com/in/jacobo-pereira-lacomba
